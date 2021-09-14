@@ -1,4 +1,4 @@
-# Installation/Setup
+# Installation and Setup
 Follow these instructions to get all the necessary software installed! Ask the SSWEs for help if you have any questions. 
 ## Flutter/Android Studio installation
 Navigate to the Flutter installation instructions found for your operating system [here](https://flutter.dev/docs/get-started/install). Then follow the steps in the following sections:
