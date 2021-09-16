@@ -9,3 +9,7 @@ Next, try out this **Flutter starter project**!
 Finally, using what you learned in the example app, set up the basic framework for the UNICEF Pocketbook app in the repo! 
 
 The bottom navbar has already been implemented. Your job is to get the body of the app to **display the 4 different views** of the app (Home, Compare, Reporting, More) based on which tab in the navbar is clicked. The structure/content/functionality of each view should be **contained in a separate file** in the `sections` folder. No need to implement extensive features in each view right now; the goal is to get the app to display content from the files in `section` so that we don't do all of our programming in `main.dart`.
+
+Finally, for backend, we'll be using the SQFlite plugin for Flutter.
+
+Spend some time exploring the documentation ([1](https://pub.dev/packages/sqflite)) ([2](https://github.com/tekartik/sqflite)) for this plugin!
