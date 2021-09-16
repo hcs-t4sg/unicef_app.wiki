@@ -1,5 +1,3 @@
-# UX Starter Project/Onboarding
-
 ## Part 1: Learn
 
 UI/UX is not just about making things look good, it's about making things **function well**. Do some reading on critical principles that will guide the rest of your design:
