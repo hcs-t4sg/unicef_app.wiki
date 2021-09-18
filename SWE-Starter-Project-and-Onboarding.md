@@ -5,14 +5,19 @@ First, read through this [simplified introduction to Dart and Flutter.](https://
 
 Next, make sure you've gone through all the steps on the **setup/installation page** on this wiki.
 
-Next, try out this **Flutter starter project**!
+# Part 2: Example App
+Next, try out this **Flutter starter project**! This particular starter project is provided by Codelab.
 [Part 1](https://flutter.dev/docs/get-started/codelab)
 [Part 2](https://codelabs.developers.google.com/codelabs/first-flutter-app-pt2)
 
-Finally, using what you learned in the example app, set up the basic framework for the UNICEF Pocketbook app in the repo! 
+Walk through the example app/starter project very carefully to make sure you understand what it is that they are doing. This will be very helpful in the next portion of our starter project! Please let your SSWEs know if you run into any issues in this portion.
+
+# Part 3: Our App
+Now, using what you learned in the example app, set up the basic framework for the UNICEF Pocketbook app in the repo! 
 
 The bottom navbar has already been implemented. Your job is to get the body of the app to **display the 4 different views** of the app (Home, Compare, Reporting, More) based on which tab in the navbar is clicked. The structure/content/functionality of each view should be **contained in a separate file** in the `sections` folder. No need to implement extensive features in each view right now; the goal is to get the app to display content from the files in `section` so that we don't do all of our programming in `main.dart`.
 
+# Part 4: Backend (SQFlite)
 Finally, for backend, we'll be using the SQFlite plugin for Flutter.
 
 Spend some time exploring the documentation ([1](https://pub.dev/packages/sqflite)) ([2](https://github.com/tekartik/sqflite)) for this plugin!
