@@ -1,4 +1,7 @@
-First, check out this [simplified introduction to Dart and Flutter.](https://www.freecodecamp.org/news/https-medium-com-rahman-sameeha-whats-flutter-an-intro-to-dart-6fc42ba7c4a3/)
+# Part 1: Introduction
+We will be using Flutter, a software development kit by Google, to revamp the UNICEF Pocketbook App. Flutter is written in a programming language called Dart. Don't worry if you've never heard of it! If you have experience with C or Java, the syntax will look very familiar to you. The goal of this starter project is to get you acclimated to the syntax and uses of Flutter and Dart.
+
+First, read through this [simplified introduction to Dart and Flutter.](https://www.freecodecamp.org/news/https-medium-com-rahman-sameeha-whats-flutter-an-intro-to-dart-6fc42ba7c4a3/) It will give you a good idea of what to expect when getting started with Flutter.
 
 Next, make sure you've gone through all the steps on the **setup/installation page** on this wiki.
 
