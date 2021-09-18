@@ -21,3 +21,5 @@ The bottom navbar has already been implemented. Your job is to get the body of t
 Finally, for backend, we'll be using the SQFlite plugin for Flutter.
 
 Spend some time exploring the documentation ([1](https://pub.dev/packages/sqflite)) ([2](https://github.com/tekartik/sqflite)) for this plugin!
+
+We know documentation can be quite dense sometimes, so also read over [this article](https://flutter.dev/docs/cookbook/persistence/sqlite) outlining how SQFlite is used to implement SQLite in Flutter.
