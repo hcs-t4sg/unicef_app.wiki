@@ -19,6 +19,8 @@ The bottom navbar has already been implemented. Your job is to get the body of t
 
 Feel free to modify the structure/implementation of the bottom navbar (if needed) in the implementation process!
 
+**Warning: ** Be careful not to push your starter project to the main branch of this repository. Ask us (Kayla and Matthew) any technical questions if you are unfamiliar with Git—better safe than sorry!
+
 # Part 4: Backend (SQFlite)
 Finally, for backend, we'll be using the SQFlite plugin for Flutter.
 
