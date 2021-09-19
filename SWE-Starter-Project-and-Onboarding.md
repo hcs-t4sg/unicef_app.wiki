@@ -17,6 +17,8 @@ Now, using what you learned in the example app, set up the basic framework for t
 
 The bottom navbar has already been implemented. Your job is to get the body of the app to **display the 4 different views** of the app (Home, Compare, Reporting, More) based on which tab in the navbar is clicked. The structure/content/functionality of each view should be **contained in a separate file** in the `/sections` folder. No need to implement extensive features in each view right now; the goal is to get the app to display content from the files in `/sections` so that we don't do all of our programming in `main.dart`.
 
+Feel free to modify the structure/implementation of the bottom navbar (if needed) in the implementation process!
+
 # Part 4: Backend (SQFlite)
 Finally, for backend, we'll be using the SQFlite plugin for Flutter.
 
