@@ -1,1 +1,1 @@
-This page is for important links, references, and tutorials related to Flutter, Dart, SQLITE, and the UNICEF app and its implementation.
+This page is for important links, references, and tutorials related to Flutter, Dart, SQLite, and the UNICEF app and its implementation.
