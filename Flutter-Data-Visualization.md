@@ -7,3 +7,6 @@ Medium Article
 
 Github list of resources for chart:
 - https://github.com/Solido/awesome-flutter/blob/master/README.md#charts
+
+Flutter_chart
+- https://pub.dev/packages/charts_flutter
