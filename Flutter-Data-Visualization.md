@@ -3,3 +3,6 @@ Syncfusion Flutter Charts
 
 Medium Article
 - https://medium.com/swlh/graphic-a-flutter-data-visualization-library-base-on-grammar-of-graphics-75ca751f5cae
+
+Github list of resources for chart:
+- https://github.com/Solido/awesome-flutter/blob/master/README.md#charts
